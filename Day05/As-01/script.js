@@ -79,3 +79,17 @@ return student.course == "MERN stack";
 
 });
 console.log(mernStudents);
+
+const highStudents = students.filter((student) => {
+
+})
+
+
+
+const result = students.filter((student) => {
+    return student.marks > 75;
+});
+
+result.forEach((student) => {
+    console.log(`${student.name} - ${student.marks}`);
+});
