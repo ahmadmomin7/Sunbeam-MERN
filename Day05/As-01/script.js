@@ -103,3 +103,9 @@ const sortedStudents = students.sort((a, b) => {
 });
 
 console.table(sortedStudents);
+
+const upperNames = students.map((student) => {
+    return student.name.toUpperCase();
+});
+
+console.log(upperNames);
