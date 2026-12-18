@@ -97,3 +97,9 @@ result.forEach((student) => {
 const resultId = students.find((student) => {
     return student.id==3
 });
+
+const sortedStudents = students.sort((a, b) => {
+    return b.marks - a.marks;
+});
+
+console.table(sortedStudents);
