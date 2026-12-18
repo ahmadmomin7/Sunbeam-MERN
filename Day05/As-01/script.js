@@ -93,3 +93,7 @@ const result = students.filter((student) => {
 result.forEach((student) => {
     console.log(`${student.name} - ${student.marks}`);
 });
+
+const resultId = students.find((student) => {
+    return student.id==3
+});
