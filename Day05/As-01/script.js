@@ -51,6 +51,31 @@ const students = [
         course: "Python",
         marks: 88,
         city: "Pune",
-        // Remaining properties are cut off in the image
+      
     }
 ];
+
+students.forEach((students) => {
+    console.log(students);
+});
+
+const studentDetails = students.map((student) => {
+return{
+    name : student.name,
+    email : student.email,
+    course : student.course,
+
+
+};
+
+});
+console.log(studentDetails);
+
+
+const mernStudents = students.filter((student) => {
+return student.course == "MERN stack";
+
+
+
+});
+console.log(mernStudents);
