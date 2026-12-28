@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://localhost:8000/users/signin
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \r
+
+    \    \"email\" : \"ahmad165@example.com\",\r
+
+    \    \"password\" :\"ahmad@123\"\r
+
+    }"
+order: 1000

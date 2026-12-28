@@ -1,0 +1,4 @@
+$kind: http-request
+url: http://localhost:8000/books
+method: GET
+order: 3000

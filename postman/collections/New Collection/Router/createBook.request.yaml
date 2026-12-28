@@ -1,0 +1,7 @@
+$kind: http-request
+url: http://localhost:8000/books
+method: POST
+body:
+  type: json
+  content: '{"id":14,"name":"Yogi","author":"Desai","subject":"Entertainment","price":1000}'
+order: 2000
