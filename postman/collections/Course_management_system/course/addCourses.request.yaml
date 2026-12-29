@@ -1,0 +1,21 @@
+$kind: http-request
+url: http://localhost:8000/course/add/
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"courseName\": \"React & Next.js\",\r
+
+    \  \"description\": \"Modern frontend development with React\",\r
+
+    \  \"startDate\": \"2027-03-01\",\r
+
+    \  \"endDate\": \"2027-05-15\",\r
+
+    \  \"totalPlannedHours\": 60,\r
+
+    \  \"status\": \"Ongoing\"\r
+
+    }"
+order: 1000

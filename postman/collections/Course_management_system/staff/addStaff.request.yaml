@@ -1,0 +1,19 @@
+$kind: http-request
+url: http://localhost:8000/staff/add/
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"name\": \"Aarav Kulkarni\",\r
+
+    \  \"email\": \"aarav.k@example.com\",\r
+
+    \  \"password\": \"StaffPass@123\",\r
+
+    \  \"phone\": \"9823012345\",\r
+
+    \  \"designation\": \"Lab Instructor\"\r
+
+    }"
+order: 1000

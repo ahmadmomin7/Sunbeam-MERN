@@ -1,0 +1,17 @@
+$kind: http-request
+url: http://localhost:8000/course/update/1
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \  \"courseName\": \"Data Structures & Algorithms\",\r
+
+    \  \r
+
+    \  \"totalPlannedHours\": 100\r
+
+    \r
+
+    }"
+order: 4000

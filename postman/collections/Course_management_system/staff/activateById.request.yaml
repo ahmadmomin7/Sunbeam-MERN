@@ -1,0 +1,4 @@
+$kind: http-request
+url: http://localhost:8000/staff/activate/2
+method: PUT
+order: 4000
