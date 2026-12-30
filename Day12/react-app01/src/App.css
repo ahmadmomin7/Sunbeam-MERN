@@ -182,3 +182,19 @@
     border-right-color: var(--border);
   }
 }
+
+.course-card {
+  margin: 24px auto;
+  padding: 16px 24px;
+  max-width: 360px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--social-bg);
+  box-shadow: var(--shadow);
+  color: var(--text-h);
+}
+
+.course-card h5 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
