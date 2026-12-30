@@ -1,0 +1,8 @@
+$kind: http-request
+url: http://localhost:8000/books/2/changeprice/1000
+method: PATCH
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0dfv}}"
+order: 4000
