@@ -1,0 +1,22 @@
+
+# Ignore node_modules in every folder
+node_modules/
+
+# Ignore environment files in every folder
+.env
+.env.*
+
+# Allow example environment files
+!.env.example
+
+# Ignore log files
+*.log
+npm-debug.log*
+
+# Ignore build folders
+dist/
+build/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
